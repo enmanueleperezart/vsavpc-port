@@ -1,0 +1,11 @@
+Pon aquí tus archivos antes de compilar:
+
+  vsavs01.zip   (Vampire Savior Arrange, USA, rc7: el que crea el kit; ya trae dentro la clave, vsavj.key)
+  vsavj.zip     (Vampire Savior, Japan 970519)
+  vsav.zip      (Vampire Savior, Euro 970519)
+
+vsavs01.zip se crea con vsav-arrange-rc7-kit.zip (https://arcadepatches.com/vsav-arrange/), que necesita tu vsavj.zip,
+tu vsav2.zip (Vampire Savior 2, Japan 970913) y la ISO de Vampire: Darkstalkers Collection (PlayStation 2, Japón).
+El README explica los pasos.
+
+Git los ignora: nunca se suben.

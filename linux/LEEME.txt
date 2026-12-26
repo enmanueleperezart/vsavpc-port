@@ -1,0 +1,8 @@
+Vampire Savior para Linux
+
+1. Abre «Vampire Savior». Si tu escritorio no lo abre con doble clic, desde una terminal: ./"Vampire Savior"
+2. La primera vez pide tu copia de la ROM: vsavs01.zip (Vampire Savior Arrange, USA, rc7; el README dice cómo crearla). La guarda y no la vuelve a pedir.
+   Si no aparece la ventana para elegir archivos, instala «zenity», o crea aquí una carpeta llamada rom y ponla dentro.
+3. Para tenerlo en el menú de aplicaciones: sh acceso-directo.sh  (con --quitar, lo saca)
+
+Este programa no incluye el juego. Los ajustes y las partidas se guardan en ~/.local/share/Vampire Savior PC/
