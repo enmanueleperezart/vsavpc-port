@@ -89,3 +89,5 @@ sitio (`vs/model.cpp`); sin las filas MOTION y RANDOM (`fight/colour_editor.cpp`
 
 **1.13** — Color Edit: las voces suenan siempre. El sonido del cursor dura casi un segundo y la placa descarta lo que se le pide
 mientras tanto; ahora se corta al llegar la voz (`vs/model.cpp`).
+
+**25 de diciembre de 2026, noche** — GitHub publica las versiones en Releases (`.github/workflows/compilar.yml`, `.github/release.md`).

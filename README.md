@@ -8,6 +8,8 @@ y el de crear el Arrange son suyos ([créditos](#créditos)).
 
 **Este proyecto no incluye el juego.** Necesitas tu propia copia de las ROMs y no se ofrece ayuda para conseguirlas.
 
+**[Descargar para Mac, Windows o Linux](https://github.com/enmanueleperezart/vsavpc-port/releases/latest)**, sin compilar nada. Ahí mismo dice qué archivos pide y cómo se abre.
+
 ## Qué añade esta versión
 
 - **Menús como los de PlayStation**, con el fondo de la pantalla de versus, las letras, el murciélago y los sonidos leídos de
@@ -125,6 +127,9 @@ aplicaciones. La versión que compila GitHub funciona en distribuciones con glib
 
 Con el proyecto en GitHub: pestaña **Actions** → **Compilar** → **Run workflow**. GitHub compila las tres versiones con
 `--sin-rom` y las deja como descargas al final de esa página. No necesita las ROMs.
+
+Si además escribes un número en **Versión**, como `1.0.0`, las publica en **Releases** cuando las tres hayan salido bien. El texto que
+las acompaña está en `.github/release.md`.
 
 ## Controles
 
